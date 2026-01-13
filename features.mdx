@@ -1,0 +1,111 @@
+---
+title: Core Features
+description: Explore the essential tools and capabilities for managing your project documentation effectively.
+---
+
+## Overview
+
+Maycon Mota provides a comprehensive suite of tools to streamline your project documentation. You organize content into intuitive folders, collaborate seamlessly with teams, track changes through version history, and leverage powerful search and export options. These features ensure your docs stay current, accessible, and scalable.
+
+<Columns cols={2}>
+  <Card title="Organize with Folders" icon="folder" href="#document-organization">
+    Structure your documentation hierarchically for easy navigation.
+  </Card>
+  <Card title="Collaborate Effectively" icon="users" href="#collaboration">
+    Share, review, and co-edit docs in real-time.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#version-history">
+    Track edits and revert changes effortlessly.
+  </Card>
+  <Card title="Search & Export" icon="search" href="#search-export">
+    Find content quickly and export in multiple formats.
+  </Card>
+</Columns>
+
+## Document Organization and Folders
+
+Create a logical structure for your documentation using folders and subfolders. You nest pages deeply to match your project's architecture, such as `/api/reference` or `/guides/advanced`.
+
+<Steps>
+  <Step title="Create a Folder" icon="folder-plus">
+    Navigate to your workspace root. Click the `{New Folder}` button and name it descriptively, like `User Guides`.
+  </Step>
+  <Step title="Add Pages" icon="file-plus">
+    Inside the folder, select `{New Page}`. Use Markdown or MDX for rich content.
+  </Step>
+  <Step title="Reorder Content" icon="move">
+    Drag and drop folders and pages to adjust the hierarchy. Changes update the navigation sidebar instantly.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Use consistent naming conventions like kebab-case for URLs: `user-guides.mdx`.
+</Callout>
+
+## Collaboration and Sharing Options
+
+Invite team members to collaborate. You control permissions at folder or page level, from view-only to full edit access.
+
+<Tabs>
+  <Tab title="Invite Users" icon="user-plus">
+    Go to workspace settings. Enter emails and assign roles: `{admin}`, `{editor}`, or `{viewer}`.
+  </Tab>
+  <Tab title="Share Links" icon="share-2">
+    Generate public or password-protected links. Embed docs via `{iframe}` on your site.
+  </Tab>
+  <Tab title="Real-time Editing" icon="edit-3">
+    Multiple users edit simultaneously. Changes appear live with user avatars indicating activity.
+  </Tab>
+</Tabs>
+
+## Version History and Editing Tools
+
+Every edit creates a version snapshot. You compare changes, restore previous versions, and use markdown editors with live preview.
+
+<Expandable title="Advanced Editing Features" default-open="false">
+
+Rich text tools include syntax highlighting for code blocks, image uploads, and table builders. Keyboard shortcuts like `<Ctrl>+<K>` open search.
+
+```javascript
+// Example: Embed a code block with highlighting
+console.log('Hello, Maycon Mota!');
+const docs = { organized: true, collaborative: true };
+```
+
+</Expandable>
+
+To view history:
+
+| Action | Shortcut | Description |
+|--------|----------|-------------|
+| View History | `<Ctrl>+<H>` | Opens version timeline |
+| Compare Versions | Select two | Side-by-side diff view |
+| Restore Version | Click `{Restore}` | Reverts to selected snapshot |
+
+## Search and Export Functionalities
+
+Search across all docs with full-text indexing. Export to PDF, HTML, or ZIP archives.
+
+<CodeGroup tabs="CLI,API">
+  ```bash
+  # Export via CLI
+  maycon export --folder="guides" --format=pdf --output="./exports"
+  ```
+  ```javascript
+  // Export via API
+  const response = await fetch('https://api.example.com/v1/export', {
+    method: 'POST',
+    headers: { 'Authorization': 'Bearer YOUR_TOKEN' },
+    body: JSON.stringify({
+      folder: 'guides',
+      format: 'pdf'
+    })
+  });
+  ```
+</CodeGroup>
+
+<Callout kind="info">
+  Exports include all nested content. Use filters for selective exports.
+</Callout>
+
+These core features empower you to maintain professional documentation. Start by organizing your first folder today.

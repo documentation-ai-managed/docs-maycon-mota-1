@@ -1,0 +1,127 @@
+---
+title: Getting Started with Maycon Mota
+description: Set up your account and create your first documentation space in just a few minutes.
+---
+
+## Prerequisites
+
+Before you begin, ensure you have:
+
+- A modern web browser like Chrome or Firefox
+- An email address for account verification
+- Optional: Node.js `{>=18}` if using the CLI for uploads
+
+<Callout kind="info">
+
+Maycon Mota is a browser-based tool, so no local installation is required for basic setup. The CLI enhances file management for larger projects.
+
+</Callout>
+
+## Create Your Account
+
+Sign up takes under two minutes. Follow these steps to get started.
+
+<Steps>
+  <Step title="Visit the Dashboard" icon="globe">
+    Open your browser and navigate to `https://dashboard.mayconmota.com`.
+  </Step>
+  <Step title="Sign Up" icon="user-plus">
+    Click **Sign Up** and enter your email, name, and a secure password. Verify your email via the confirmation link sent to your inbox.
+  </Step>
+  <Step title="Log In" icon="log-in">
+    Return to the dashboard and log in with your credentials. You'll land on the main workspace.
+  </Step>
+</Steps>
+
+## Create Your First Documentation Space
+
+A documentation space organizes all your project docs in one place.
+
+<Steps>
+  <Step title="New Space" icon="plus">
+    Click **New Space** in the top-right corner.
+  </Step>
+  <Step title="Configure Space" icon="settings">
+    Enter a name like `my-react-app-docs`, select a template (e.g., "JavaScript"), and choose visibility: public or private.
+  </Step>
+  <Step title="Publish" icon="globe">
+    Save and publish. Your space is now live at `https://docs.mayconmota.com/my-react-app-docs`.
+  </Step>
+</Steps>
+
+## Upload Initial Project Files
+
+Add your project's `README.md`, source code, or config files quickly.
+
+<Tabs>
+  <Tab title="Web UI" icon="mouse-pointer">
+    Drag and drop files into the file explorer or use **Upload** button.
+
+    <Image
+      src="https://via.placeholder.com/800x400?text=Upload+Interface"
+      alt="Web UI file upload interface"
+      width="800"
+      height="400"
+    />
+  </Tab>
+  <Tab title="CLI" icon="terminal">
+    Install the CLI and upload files programmatically.
+
+    <CodeGroup tabs="npm,yarn" show-lines="true">
+      ````bash
+      npm install -g @mayconmota/cli
+      ````
+      ````bash
+      yarn global add @mayconmota/cli
+      ````
+    </CodeGroup>
+
+    Authenticate and upload:
+
+    ````bash
+    maycon login --email your@email.com
+    maycon upload my-react-app-docs README.md package.json src/
+    ````
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+
+Use the CLI for automation in CI/CD pipelines. Store your token securely as `MAYCON_TOKEN`.
+
+</Callout>
+
+## Basic Interface Tour
+
+Explore the core areas with these key sections.
+
+<Columns cols={3}>
+  <Card title="Editor" icon="edit-3" href="#editor">
+    Write and preview MDX docs with live rendering and syntax highlighting.
+  </Card>
+  <Card title="File Explorer" icon="folder" href="#explorer">
+    Organize files, folders, and assets. Supports Git integration.
+  </Card>
+  <Card title="Publish Settings" icon="globe" href="#publish">
+    Customize domains, SEO, and access controls.
+  </Card>
+</Columns>
+
+## Next Steps
+
+Congratulations! You've set up your first space.
+
+<Columns cols={2}>
+  <Card title="Customize Your Docs" icon="brush" href="/introduction">
+    Learn advanced formatting and components.
+  </Card>
+  <Card title="Integrate Authentication" icon="shield" href="/authentication">
+    Add user logins and protected pages.
+  </Card>
+</Columns>
+
+<Callout kind="success">
+
+Ready to build? Dive into [collaboration features](/guide/collaboration) next.
+
+</Callout>

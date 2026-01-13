@@ -1,0 +1,137 @@
+---
+title: Changelog
+description: Track the latest updates, new features, and improvements in Maycon Mota.
+---
+
+## Overview
+
+Stay current with Maycon Mota's evolution. You receive regular updates that enhance documentation management, improve performance, and add powerful features. Review release notes below to understand changes and plan migrations.
+
+<Callout kind="info">
+  Check the <a href="#upcoming">Upcoming Changes</a> section for previews of what's next.
+</Callout>
+
+## Recent Releases
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added real-time collaboration for shared docs, enabling multiple users to edit simultaneously.
+- Introduced version history with diff views, so you can compare changes easily.
+
+## Improvements
+
+- Enhanced search with fuzzy matching and full-text indexing for faster results.
+- Optimized rendering performance by `{20%}` for large documentation sites.
+
+## Bug Fixes
+
+- Fixed export issues with embedded images in PDF generation.
+- Resolved authentication token refresh loops in long sessions.
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Integrated custom themes with CSS variables, using your brand color `#3B82F6`.
+- Added webhook support for automatic deployments on doc updates.
+
+## Bug Fixes
+
+- Patched sidebar navigation collapse on mobile devices.
+- Corrected markdown table rendering for nested lists.
+
+## Improvements
+
+- Upgraded MDX parser for better JSX component support.
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["breaking", "feature"]}>
+
+## New Features
+
+- Core documentation workspace with MDX editing and preview.
+- API endpoints for programmatic doc management at `https://api.example.com/docs`.
+
+## Breaking Changes
+
+- Updated config format from YAML to JSON. Migrate your files:
+
+<CodeGroup tabs="Before,After">
+```yaml
+# Before (YAML)
+title: "My Docs"
+theme: blue
+```
+```json
+// After (JSON)
+{
+  "title": "My Docs",
+  "theme": "blue"
+}
+```
+</CodeGroup>
+
+## Initial Setup
+
+- Basic authentication with `{API_KEY}`.
+
+</Update>
+
+## Upcoming Changes
+
+<ExpandableGroup>
+
+<Expandable title="v1.3.0 Preview (November 2024)" default-open="true">
+
+Expect AI-powered content suggestions and advanced analytics. Prepare by updating your integrations to the latest SDK.
+
+<Columns cols={2}>
+  <Card title="AI Assistant" icon="zap" href="/docs/ai-features">
+    Auto-generate sections from prompts.
+  </Card>
+  <Card title="Analytics Dashboard" icon="bar-chart" href="/docs/analytics">
+    Track doc views and engagement.
+  </Card>
+</Columns>
+
+</Expandable>
+
+<Expandable title="Migration Guide">
+
+Follow these steps to upgrade:
+
+<Steps>
+  <Step title="Backup" icon="database">
+    Export all docs via the dashboard.
+  </Step>
+  <Step title="Update Config" icon="settings">
+    Convert YAML to JSON as shown above.
+  </Step>
+  <Step title="Test Locally" icon="play">
+    Run `npm run dev` to verify.
+  </Step>
+</Steps>
+
+  </Expandable>
+
+</ExpandableGroup>
+
+## Stay Updated
+
+Subscribe to notifications or check the dashboard at `https://dashboard.example.com` for instant alerts. Use the API to fetch changelogs programmatically:
+
+```javascript
+const response = await fetch('https://api.example.com/changelog', {
+  headers: { Authorization: `Bearer ${YOUR_API_KEY}` }
+});
+const updates = await response.json();
+```
+
+<Callout kind="tip">
+  Link your GitHub repo for automatic changelog generation on releases.
+</Callout>

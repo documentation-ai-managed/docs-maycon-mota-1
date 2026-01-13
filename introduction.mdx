@@ -1,0 +1,108 @@
+---
+title: Introduction to Maycon Mota
+description: Discover Maycon Mota, a versatile documentation platform designed for organizing and managing project documentation efficiently.
+---
+
+## Overview
+
+Maycon Mota provides a powerful space to organize, create, and manage all your project documentation. You get a centralized hub with rich MDX support, interactive components, and seamless collaboration tools. Build comprehensive docs sites quickly without managing complex builds.
+
+## Key Features
+
+Maycon Mota stands out with intuitive tools that streamline your documentation workflow.
+
+<Columns cols={3}>
+  <Card title="Rich Components" icon="components" href="#components">
+    Use pre-built components like `<Callout>`, `<Steps>`, and `<Tabs>` to create engaging docs without custom code.
+  </Card>
+  <Card title="MDX Powered" icon="file-text" href="#mdx">
+    Write in familiar Markdown with full JSX support for dynamic content and zero parsing errors.
+  </Card>
+  <Card title="Fast Collaboration" icon="users" href="#collaboration">
+    Share editable spaces, track changes, and collaborate in real-time with your team.
+  </Card>
+</Columns>
+
+## Quick Start
+
+Get up and running in minutes. Follow these steps to create your first documentation page.
+
+<Steps>
+  <Step title="Sign Up" icon="user-plus">
+    Visit `https://dashboard.example.com` and create a free account using your email.
+  </Step>
+  <Step title="Create Space" icon="folder-plus">
+    Set up a new documentation space for your project and configure basic settings.
+  </Step>
+  <Step title="Add First Page" icon="file-plus">
+    Upload your `introduction.mdx` file or use the editor to start writing.
+  </Step>
+  <Step title="Publish" icon="globe">
+    Preview changes and publish your site live.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Pro tip: Start with the frontmatter in your MDX files for proper titles and descriptions.
+</Callout>
+
+## Example Usage
+
+Embed interactive code examples directly in your docs. Here's a multi-language setup snippet.
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  // Initialize Maycon Mota client
+  import { MayconMota } from '@maycon-mota/sdk';
+
+  const client = new MayconMota({ apiKey: 'YOUR_API_KEY' });
+  const docs = await client.spaces.list();
+  console.log(docs);
+  ```
+  ```python
+  # Install via pip: pip install maycon-mota
+  from maycon_mota import Client
+
+  client = Client(api_key="YOUR_API_KEY")
+  docs = client.spaces.list()
+  print(docs)
+  ```
+</CodeGroup>
+
+## Quick Navigation
+
+Jump to essential sections to dive deeper.
+
+<Columns cols={2}>
+  <Card title="Quickstart Guide" icon="zap" href="/quickstart">
+    Set up your first project in under 5 minutes.
+  </Card>
+  <Card title="Authentication" icon="lock" href="/authentication">
+    Secure your spaces with API keys and tokens.
+  </Card>
+  <Card title="Configuration" icon="settings" href="/configuration">
+    Customize themes and components.
+  </Card>
+  <Card title="Changelog" icon="git-branch" href="/changelog">
+    Stay updated with the latest releases.
+  </Card>
+</Columns>
+
+## Why Choose Maycon Mota
+
+<Expandable title="Advanced Benefits" default-open="false">
+
+Maycon Mota excels in scalability and customization. You can handle teams of any size with role-based access and integrate with `https://api.example.com` for dynamic data. Unlike static generators, it supports live previews and automatic deployments.
+
+| Feature | Maycon Mota | Traditional MDX |
+|---------|-------------|-----------------|
+| Components | 15+ interactive | Basic only |
+| Collaboration | Real-time | Git-based |
+| Deployment | Instant | Build required |
+| Cost | Free tier | Hosting extra |
+
+</Expandable>
+
+<Callout kind="success">
+  Ready to start? Head to the [Quickstart](/quickstart) for hands-on setup.
+</Callout>
